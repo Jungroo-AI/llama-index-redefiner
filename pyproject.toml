@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llama-index-redefiner"
+dynamic = ["version"]
+description = "LlamaIndex components that mask personal data or extract entities defined in a plain-English rulebook, using ReDefiNER."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Cibe Hariharan K", email = "cibe@jungroo.com" }, { name = "Sethuraman T A" }, { name = "Jungroo AI Labs" }]
+requires-python = ">=3.10"
+keywords = ["llama-index", "llamaindex", "pii", "redaction", "rag", "named-entity-recognition", "redefiner"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Security",
+]
+dependencies = [
+    "llama-index-core>=0.12",
+    "redefiner>=1.0.9",
+]
+
+[project.urls]
+Homepage = "https://github.com/Jungroo-AI/llama-index-redefiner"
+Repository = "https://github.com/Jungroo-AI/llama-index-redefiner"
+Issues = "https://github.com/Jungroo-AI/llama-index-redefiner/issues"
+ReDefiNER = "https://github.com/jungroo-ai/redefiner"
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.dynamic]
+version = { attr = "llama_index_redefiner.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+markers = ["slow: loads the real model (about 0.8 GB, downloaded once)"]
+addopts = "-m 'not slow'"
+
+[tool.ruff]
+line-length = 120
