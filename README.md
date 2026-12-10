@@ -94,6 +94,23 @@ pytest              # fast tests with a stand-in model
 pytest -m slow      # the real model on CPU
 ```
 
+## Citation
+
+How ReDefiNER works and how it was tested is described in the technical report,
+[arXiv:2612.14592](https://arxiv.org/abs/2612.14592).
+
+```bibtex
+@misc{redefiner2026,
+  title         = {ReDefiNER: Rule-Defined Named Entity Recognition},
+  author        = {Cibe Hariharan Kumaresan and {Sethuraman T A}},
+  year          = {2026},
+  eprint        = {2612.14592},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.14592}
+}
+```
+
 ## Licence
 
 Apache License 2.0. See [LICENSE](LICENSE). Made by [Jungroo AI Labs](https://jungroo.com).
